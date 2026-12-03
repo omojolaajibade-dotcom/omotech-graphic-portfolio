@@ -1,0 +1,545 @@
+[
+  {
+    "n": 1,
+    "slug": "aurevia-identity",
+    "title": "Aurevia Group — Corporate Identity",
+    "cat": 0,
+    "pages": [
+      1,
+      5
+    ],
+    "problem": "A premium advisory group needs a recognisable identity that works on formal documents and small digital surfaces.",
+    "objective": "Build a coherent identity that gives prospective clients a consistent first impression.",
+    "audience": "Executives, strategic partners and corporate communications teams",
+    "decision": "An angular AV mark anchors the system. Champagne gold distinguishes key details, while the black wordmark and restrained supporting typography keep formal applications legible.",
+    "outputs": [
+      "Primary and secondary logo lockups",
+      "AV monogram",
+      "colour and type standards",
+      "branded stationery mockups"
+    ],
+    "original_pages": 6,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp"
+    ]
+  },
+  {
+    "n": 2,
+    "slug": "nexora-identity",
+    "title": "Nexora Digital — Technology Identity",
+    "cat": 0,
+    "pages": [
+      1,
+      5
+    ],
+    "problem": "A technology company needs to communicate technical credibility across proposals, its website and social channels.",
+    "objective": "Give the company a mark that stays recognisable from small icons to presentation covers.",
+    "audience": "Technology buyers, operations leads and digital partners",
+    "decision": "An angular N suggests a connection between systems. Electric blue adds emphasis within a navy and white palette sized for digital and print use.",
+    "outputs": [
+      "Logo system and SVG artwork",
+      "typography and palettes",
+      "stationery",
+      "presentation and social applications"
+    ],
+    "original_pages": 6,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp"
+    ]
+  },
+  {
+    "n": 3,
+    "slug": "primehold-profile",
+    "title": "Primehold Global — Corporate Profile",
+    "cat": 1,
+    "pages": [
+      0,
+      4,
+      8
+    ],
+    "problem": "Prospective partners need a concise way to understand a cross-border advisory business before an introductory meeting.",
+    "objective": "Make services, leadership and examples of delivery easy to find in a 12-page publication.",
+    "audience": "Procurement teams, prospective partners and executive sponsors",
+    "decision": "A repeating editorial grid separates claims, organisation and project examples. Navy and gold give the publication a consistent tone, with architecture photography opening the narrative.",
+    "outputs": [
+      "12-page company profile",
+      "service overview",
+      "leadership and structure",
+      "illustrative engagement highlights"
+    ],
+    "original_pages": 12,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 4,
+    "slug": "meridian-brochure",
+    "title": "Meridian Advisory — Services Brochure",
+    "cat": 1,
+    "pages": [
+      0,
+      2,
+      6
+    ],
+    "problem": "Prospects may understand their operating problem but find it hard to choose an advisory engagement.",
+    "objective": "Help a decision-maker identify a service and book a focused introductory conversation.",
+    "audience": "Business owners, commercial directors and operations executives",
+    "decision": "The brochure moves from the buyer’s decision to service choices, a three-stage process and sample experiences. Each section keeps one main message visible.",
+    "outputs": [
+      "8-page brochure",
+      "service descriptions",
+      "process overview",
+      "illustrative testimonials and contact page"
+    ],
+    "original_pages": 8,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 5,
+    "slug": "aurevia-flyer",
+    "title": "Aurevia Group — Private Advisory Promotion",
+    "cat": 2,
+    "pages": [
+      0,
+      1
+    ],
+    "problem": "A single promotional message needs to work in both a portrait placement and a square social feed.",
+    "objective": "Encourage consultation enquiries with one concise proposition and one action.",
+    "audience": "Founders, leadership teams and prospective advisory clients",
+    "decision": "Executive photography supports the brand tone. The typography and call to action retain their hierarchy across both crops.",
+    "outputs": [
+      "Portrait flyer",
+      "square social graphic",
+      "consultation call to action"
+    ],
+    "original_pages": 2,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp"
+    ]
+  },
+  {
+    "n": 6,
+    "slug": "eloria-social",
+    "title": "Eloria Skin — Cloudveil Social Launch",
+    "cat": 2,
+    "pages": [
+      0,
+      1,
+      4
+    ],
+    "problem": "A skincare launch needs recognisable branding across posts with different messages and viewing times.",
+    "objective": "Introduce the range, encourage discovery and communicate a sample offer without crowding small screens.",
+    "audience": "Skincare shoppers discovering the brand on Instagram and Facebook",
+    "decision": "Sage, ivory and product photography hold the campaign together. Copy and image emphasis change for the story, offer and testimonial placements.",
+    "outputs": [
+      "Seven social concepts including Instagram post and story",
+      "Facebook ad",
+      "launch",
+      "offer",
+      "sample testimonial",
+      "awareness graphic"
+    ],
+    "original_pages": 7,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 7,
+    "slug": "eloria-packaging",
+    "title": "Eloria Skin — Cloudveil Packaging",
+    "cat": 3,
+    "pages": [
+      1,
+      3,
+      4
+    ],
+    "problem": "Two related skincare products need clear identification on small labels and a coordinated shelf presentation.",
+    "objective": "Make the product name and volume easy to distinguish while giving the collection a recognisable visual system.",
+    "audience": "Skincare shoppers, stockists and packaging production teams",
+    "decision": "The front prioritises brand, product and volume. Carton faces separate product identity from directions and sample ingredients. Mockups demonstrate how the system carries across vessels and cartons.",
+    "outputs": [
+      "Serum bottle and cream jar labels",
+      "carton front, side and back",
+      "branded mockups"
+    ],
+    "original_pages": 5,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 8,
+    "slug": "aurevia-stationery",
+    "title": "Aurevia Group — Business Stationery",
+    "cat": 0,
+    "pages": [
+      0,
+      4,
+      9
+    ],
+    "problem": "A growing advisory team needs consistent everyday documents across correspondence, billing and meetings.",
+    "objective": "Standardise the mark, contact information and spacing across physical and digital templates.",
+    "audience": "Administrative staff, account teams and external recipients",
+    "decision": "Shared alignment and document margins connect the formats. Invoices reserve space for billing data and letterheads leave room for correspondence.",
+    "outputs": [
+      "Business card and reverse",
+      "letterhead",
+      "envelope",
+      "invoice",
+      "ID",
+      "folder",
+      "email signature",
+      "document cover and mockup"
+    ],
+    "original_pages": 10,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 9,
+    "slug": "nexora-investor",
+    "title": "Nexora Digital — Investor Narrative",
+    "cat": 1,
+    "pages": [
+      0,
+      4,
+      10
+    ],
+    "problem": "A fictional technology company needs to explain its customer problem, offer and commercial model in a short meeting.",
+    "objective": "Guide investors from the operating problem to a plausible rollout and clearly labelled sample financials.",
+    "audience": "Early-stage investors, strategic partners and accelerator reviewers",
+    "decision": "The story moves from fragmented workflows to a repeatable service model. A grouped bar chart gives illustrative revenue and operating profit a common scale.",
+    "outputs": [
+      "12-slide pitch deck",
+      "solution and roadmap",
+      "illustrative financial chart",
+      "PowerPoint with editable text"
+    ],
+    "original_pages": 12,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 10,
+    "slug": "nexora-web",
+    "title": "Nexora Digital — Responsive Lead Generation",
+    "cat": 4,
+    "pages": [
+      0,
+      1
+    ],
+    "problem": "A digital services website needs to turn a broad offer into a clear route to enquiry on desktop and mobile.",
+    "objective": "Help visitors discover the right service package and start a project conversation.",
+    "audience": "Operations managers, founders and procurement staff",
+    "decision": "The hero states what the business does and provides one primary action. Services, project proof and packages help visitors decide before reaching the contact section.",
+    "outputs": [
+      "Responsive HTML concept",
+      "desktop and mobile design boards",
+      "navigation, service packages and contact section"
+    ],
+    "original_pages": 2,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp"
+    ]
+  },
+  {
+    "n": 11,
+    "slug": "nexora-motion",
+    "title": "Nexora Digital — Eight-Second Logo Reveal",
+    "cat": 6,
+    "pages": [
+      0
+    ],
+    "problem": "A technology brand needs a short introduction that remains legible with the sound off.",
+    "objective": "Create an ident reusable in presentations, websites and social video.",
+    "audience": "Corporate video viewers, prospects and social audiences",
+    "decision": "Geometric lines establish movement, then the symbol resolves before the wordmark and tagline appear. The completed lockup holds long enough to read.",
+    "outputs": [
+      "8-second 16:9 MP4",
+      "motion storyboard",
+      "editable animation generator"
+    ],
+    "original_pages": 1,
+    "previews": [
+      "preview-1.webp",
+      "frame-1.jpg",
+      "frame-2.jpg",
+      "frame-3.jpg",
+      "frame-4.jpg"
+    ]
+  },
+  {
+    "n": 12,
+    "slug": "primehaven-video",
+    "title": "Primehaven Properties — Alder House Reel",
+    "cat": 6,
+    "pages": [
+      0
+    ],
+    "problem": "A property advertiser needs to communicate location, amenities and the viewing action within a short vertical ad.",
+    "objective": "Build interest and prompt private-viewing enquiries through a 20-second reel.",
+    "audience": "Mobile-first luxury property buyers and relocation prospects",
+    "decision": "Exterior, living-space and terrace shots establish the property experience. Overlays introduce one fact at a time before the brand and contact hold.",
+    "outputs": [
+      "20-second 9:16 MP4",
+      "four property scenes",
+      "end card",
+      "storyboard and editable animation generator"
+    ],
+    "original_pages": 1,
+    "previews": [
+      "preview-1.webp",
+      "frame-1.jpg",
+      "frame-2.jpg",
+      "frame-3.jpg",
+      "frame-4.jpg",
+      "frame-5.jpg"
+    ]
+  },
+  {
+    "n": 13,
+    "slug": "working-edit",
+    "title": "The Working Edit — Lifestyle Magazine",
+    "cat": 1,
+    "pages": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "problem": "A new magazine needs a repeatable structure that distinguishes articles, interviews and photographic pages.",
+    "objective": "Make an eight-page issue easy to scan while giving each story its own visual character.",
+    "audience": "Readers interested in business, work and modern living",
+    "decision": "Serif headlines and a recurring folio establish continuity. Interview and photography layouts change the pace, while the bar chart makes working-time allocations comparable.",
+    "outputs": [
+      "8-page magazine",
+      "cover and contents",
+      "feature",
+      "interview",
+      "photo essay",
+      "infographic and back cover"
+    ],
+    "original_pages": 8,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp",
+      "preview-4.webp"
+    ]
+  },
+  {
+    "n": 14,
+    "slug": "digital-transformation",
+    "title": "Digital Transformation — Seven-Stage Roadmap",
+    "cat": 5,
+    "pages": [
+      0
+    ],
+    "problem": "Non-specialist stakeholders need a shared view of what a digital transformation programme involves.",
+    "objective": "Make the sequence and purpose of seven stages understandable at a glance.",
+    "audience": "Business owners, programme sponsors and workshop participants",
+    "decision": "Numbered modules and short explanations preserve reading order. Alternating surfaces separate stages without relying on colour alone.",
+    "outputs": [
+      "Vector infographic covering strategy, website development, automation, data, marketing, monitoring and growth"
+    ],
+    "original_pages": 1,
+    "previews": [
+      "preview-1.webp"
+    ]
+  },
+  {
+    "n": 15,
+    "slug": "atlas-summit",
+    "title": "Atlas Business Summit — Event Identity",
+    "cat": 2,
+    "pages": [
+      0,
+      4,
+      6
+    ],
+    "problem": "An international summit needs one visual system for materials read at different distances and times.",
+    "objective": "Promote registration and keep important event details recognisable from invite to onsite badge.",
+    "audience": "Delegates, speakers, organisers and sponsors",
+    "decision": "An orbit motif links formats while date, venue or speaker information takes priority depending on the placement.",
+    "outputs": [
+      "Invitation",
+      "poster",
+      "announcement",
+      "programme",
+      "speaker graphic",
+      "banner",
+      "badge",
+      "two countdown designs"
+    ],
+    "original_pages": 9,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 16,
+    "slug": "maison-elan",
+    "title": "Maison Élan — Restaurant Identity and Menu",
+    "cat": 0,
+    "pages": [
+      0,
+      1,
+      5
+    ],
+    "problem": "An upscale restaurant needs a distinct identity while keeping dishes and prices easy to read.",
+    "objective": "Connect printed menus, tabletop promotions and reservation touchpoints with a consistent identity.",
+    "audience": "Diners, hospitality teams and prospective guests",
+    "decision": "An editorial serif and bronze accents establish tone. Photography sets the mood while clean ordering and clear prices support menu decisions.",
+    "outputs": [
+      "Restaurant mark",
+      "food and beverage menus",
+      "front and back covers",
+      "offer flyer",
+      "table tent",
+      "business card",
+      "social graphic"
+    ],
+    "original_pages": 8,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 17,
+    "slug": "primehold-report",
+    "title": "Primehold Global — Annual Report",
+    "cat": 5,
+    "pages": [
+      0,
+      4,
+      5
+    ],
+    "problem": "Stakeholders need to distinguish financial performance, operational progress and governance in one report.",
+    "objective": "Make illustrative annual results and forward priorities readable in a 10-page publication.",
+    "audience": "Board members, investors and corporate stakeholders",
+    "decision": "Comparative charts give sample financial values context. Financial, sustainability and governance sections use the same editorial grid so readers can move between them.",
+    "outputs": [
+      "10-page annual report",
+      "operating highlights",
+      "illustrative financial charts",
+      "governance and sustainability pages"
+    ],
+    "original_pages": 10,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 18,
+    "slug": "kinetiq-commerce",
+    "title": "Kinetiq A1 — Electronics Commerce Campaign",
+    "cat": 2,
+    "pages": [
+      0,
+      1,
+      3
+    ],
+    "problem": "Shoppers need consistent product imagery and quick access to features, price and comparison information across placements.",
+    "objective": "Help readers recognise the same headphone model and understand the offer at each buying stage.",
+    "audience": "Electronics shoppers comparing wireless headphones across ads and product pages",
+    "decision": "Obsidian product photography anchors the series. The layouts shift emphasis from hero appeal to specifications, promotion and comparison.",
+    "outputs": [
+      "Hero ad",
+      "feature infographic",
+      "discount graphic",
+      "comparison",
+      "marketplace listing",
+      "social ad"
+    ],
+    "original_pages": 6,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 19,
+    "slug": "primehaven-campaign",
+    "title": "Primehaven Properties — Real Estate Campaign",
+    "cat": 2,
+    "pages": [
+      0,
+      3,
+      4
+    ],
+    "problem": "A property business needs campaigns for sale, rental and awareness without confusing enquiries between listings.",
+    "objective": "Maintain a recognisable identity while keeping property facts and next steps specific to each placement.",
+    "audience": "Luxury home buyers, renters, relocating households and agents",
+    "decision": "Architectural imagery provides context, while clear title and price hierarchy separate each offer. Billboard and web formats favour shorter messages and one action.",
+    "outputs": [
+      "Sales and rental ads",
+      "Instagram creative",
+      "billboard",
+      "brochure cover",
+      "agent card",
+      "website banner"
+    ],
+    "original_pages": 7,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  },
+  {
+    "n": 20,
+    "slug": "studio-portfolio",
+    "title": "Omojola Kazeem Ajibade — Portfolio Publication",
+    "cat": 4,
+    "pages": [
+      0,
+      5,
+      8
+    ],
+    "problem": "A multi-disciplinary designer needs to show related capabilities without making visitors sift through unrelated files.",
+    "objective": "Help prospective clients and recruiters find relevant work and start a direct enquiry.",
+    "audience": "Business owners, corporate teams, recruiters and international freelance clients",
+    "decision": "The original portfolio publication groups work by capability. The web index adds seven categories and 20 individual case studies with search, previews and downloads.",
+    "outputs": [
+      "14-page portfolio publication",
+      "online project index",
+      "category navigation",
+      "individual case-study page system"
+    ],
+    "original_pages": 14,
+    "previews": [
+      "preview-1.webp",
+      "preview-2.webp",
+      "preview-3.webp"
+    ]
+  }
+    ]
