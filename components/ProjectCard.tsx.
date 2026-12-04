@@ -26,18 +26,13 @@ export default function ProjectCard({
   return (
     <article className="card">
       <a href={`/projects/${project.slug}`}>
-        <div className="card-preview">
-          <div className="card-inner">
-            <p className="eyebrow">{category}</p>
-
-            <h3>{project.title}</h3>
-
-            <p>{project.problem}</p>
-
-            <span className="card-link">
-              View Project →
-            </span>
-          </div>
+        <div className="card-inner">
+          <p className="eyebrow">{category}</p>
+          <h3>{project.title}</h3>
+          <p>{project.problem}</p>
+          <span className="card-link">
+            View Project →
+          </span>
         </div>
       </a>
     </article>
