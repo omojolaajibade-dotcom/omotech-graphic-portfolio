@@ -20,6 +20,11 @@ type Project = {
 };
 
 const projects = projectData as Project[];
+export function generateStaticParams() {
+  return projects.map((project) => ({
+    slug: project.slug,
+  }));
+}
 
 const categoryNames = [
   "Brand & Identity",
