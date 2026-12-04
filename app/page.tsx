@@ -54,51 +54,49 @@ export default function HomePage() {
       <Header />
 
       <main>
-        <section className="bg-blue-950 px-6 py-20 text-white md:py-28">
-          <div className="mx-auto max-w-6xl">
-            <p className="mb-4 text-sm font-bold uppercase tracking-[0.25em] text-amber-400">
-              Omotech Creative Portfolio
-            </p>
+        <section className="hero">
+          <div className="wrap hero-grid">
+            <div>
+              <p className="eyebrow">Omotech Creative Portfolio</p>
 
-            <h1 className="max-w-4xl text-4xl font-extrabold leading-tight md:text-6xl">
-              Creative Design.
-              <br />
-              Strategic Visual Communication.
-            </h1>
+              <h1>
+                Creative Design.
+                <br />
+                Strategic Visual Communication.
+              </h1>
 
-            <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
-              Explore a collection of design projects covering
-              brand identity, business publications, marketing,
-              packaging, digital experiences, information design
-              and motion graphics.
-            </p>
+              <p>
+                Explore a collection of practical design projects
+                across brand identity, business publications,
+                marketing, packaging, digital experiences,
+                information design and motion graphics.
+              </p>
 
-            <a
-              href="#portfolio"
-              className="mt-8 inline-block rounded-full bg-amber-400 px-7 py-3 font-bold text-blue-950 transition hover:bg-amber-300"
-            >
-              Explore Portfolio
-            </a>
+              <a href="#portfolio" className="btn main">
+                Explore Portfolio
+              </a>
+            </div>
+
+            <div>
+              <h2>Design with purpose.</h2>
+              <p>
+                Building clear, consistent and meaningful visual
+                experiences for businesses and organisations.
+              </p>
+            </div>
           </div>
         </section>
 
-        <section
-          id="portfolio"
-          className="bg-slate-50 px-6 py-16 md:py-20"
-        >
-          <div className="mx-auto max-w-6xl">
-            <div className="mb-10">
-              <p className="text-sm font-bold uppercase tracking-widest text-amber-700">
-                Selected Projects
-              </p>
-
-              <h2 className="mt-3 text-3xl font-extrabold text-blue-950 md:text-4xl">
-                Explore the Portfolio
-              </h2>
-
-              <p className="mt-3 text-slate-600">
-                Browse all 20 projects or filter by design category.
-              </p>
+        <section id="portfolio" className="gallery">
+          <div className="wrap">
+            <div className="gallery-head">
+              <div>
+                <p className="eyebrow">Selected Projects</p>
+                <h2>Explore the Portfolio</h2>
+                <p>
+                  Browse all 20 projects or filter by design category.
+                </p>
+              </div>
             </div>
 
             <CategoryFilter
@@ -107,13 +105,11 @@ export default function HomePage() {
               onCategoryChange={setActiveCategory}
             />
 
-            <div className="mb-6 mt-8 flex items-center justify-between">
-              <p className="font-semibold text-slate-700">
-                {filteredProjects.length} Projects
-              </p>
-            </div>
+            <p className="result">
+              Showing {filteredProjects.length} of {projects.length} projects
+            </p>
 
-            <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid">
               {filteredProjects.map((project) => (
                 <ProjectCard
                   key={project.slug}
@@ -125,16 +121,11 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section
-          id="about"
-          className="bg-white px-6 py-16 md:py-20"
-        >
-          <div className="mx-auto max-w-4xl text-center">
-            <h2 className="text-3xl font-extrabold text-blue-950">
-              About the Portfolio
-            </h2>
-
-            <p className="mt-5 leading-8 text-slate-600">
+        <section id="about" className="gallery">
+          <div className="wrap">
+            <p className="eyebrow">About</p>
+            <h2>About the Portfolio</h2>
+            <p>
               This portfolio presents practical design project
               evidence across seven creative disciplines. Each
               project provides further information about its
