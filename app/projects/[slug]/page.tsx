@@ -20,11 +20,6 @@ type Project = {
 };
 
 const projects = projectData as Project[];
-export function generateStaticParams() {
-  return projects.map((project) => ({
-    slug: project.slug,
-  }));
-}
 
 const categoryNames = [
   "Brand & Identity",
@@ -35,6 +30,12 @@ const categoryNames = [
   "Information & Data Design",
   "Motion & Video",
 ];
+
+export function generateStaticParams() {
+  return projects.map((project) => ({
+    slug: project.slug,
+  }));
+}
 
 export default async function ProjectPage({
   params,
@@ -57,113 +58,65 @@ export default async function ProjectPage({
     <>
       <Header />
 
-      <main className="min-h-screen bg-slate-50">
-        <section className="bg-blue-950 px-6 py-16 text-white md:py-24">
-          <div className="mx-auto max-w-5xl">
-            <a
-              href="/#portfolio"
-              className="mb-8 inline-block text-sm font-semibold text-amber-400 hover:text-amber-300"
-            >
-              ← Back to Portfolio
-            </a>
+      <main className="case">
+        <div className="wrap">
+          <p className="crumb">
+            <a href="/#portfolio">Portfolio</a> / {category}
+          </p>
 
-            <p className="mb-4 text-sm font-bold uppercase tracking-widest text-amber-400">
-              {category}
+          <div className="case-head">
+            <p className="eyebrow">
+              Project {project.n} of 20 · {category}
             </p>
 
-            <h1 className="max-w-4xl text-4xl font-extrabold leading-tight md:text-6xl">
-              {project.title}
-            </h1>
+            <h1>{project.title}</h1>
 
-            <p className="mt-6 text-sm text-slate-300">
-              Project {project.n} of 20
-            </p>
+            <p>{project.problem}</p>
           </div>
-        </section>
 
-        <section className="px-6 py-14 md:py-20">
-          <div className="mx-auto max-w-5xl space-y-12">
+          <div className="case-grid">
+            <section className="panel">
+              <h2>Project Overview</h2>
 
-            <article>
-              <h2 className="text-2xl font-bold text-blue-950">
-                The Problem
-              </h2>
-              <p className="mt-4 leading-8 text-slate-700">
-                {project.problem}
-              </p>
-            </article>
+              <h3>Project Objective</h3>
+              <p>{project.objective}</p>
 
-            <article>
-              <h2 className="text-2xl font-bold text-blue-950">
-                Project Objective
-              </h2>
-              <p className="mt-4 leading-8 text-slate-700">
-                {project.objective}
-              </p>
-            </article>
+              <h3>Target Audience</h3>
+              <p>{project.audience}</p>
 
-            <article>
-              <h2 className="text-2xl font-bold text-blue-950">
-                Target Audience
-              </h2>
-              <p className="mt-4 leading-8 text-slate-700">
-                {project.audience}
-              </p>
-            </article>
+              <h3>Design Decision</h3>
+              <p>{project.decision}</p>
+            </section>
 
-            <article>
-              <h2 className="text-2xl font-bold text-blue-950">
-                Design Decision
-              </h2>
-              <p className="mt-4 leading-8 text-slate-700">
-                {project.decision}
-              </p>
-            </article>
-
-            <article>
-              <h2 className="text-2xl font-bold text-blue-950">
-                Project Outputs
-              </h2>
-
-              <ul className="mt-4 list-disc space-y-3 pl-6 leading-7 text-slate-700">
+            <aside className="panel">
+              <h2>Project Outputs</h2>
+              <ul>
                 {project.outputs.map((output, index) => (
                   <li key={index}>{output}</li>
                 ))}
               </ul>
-            </article>
 
-            <article className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
-              <h2 className="text-2xl font-bold text-blue-950">
-                Project Information
-              </h2>
-
-              <p className="mt-4 text-slate-700">
+              <h3>Project Information</h3>
+              <p>
                 Original document pages: {project.original_pages}
               </p>
-
-              <p className="mt-2 text-slate-700">
+              <p>
                 Selected pages: {project.pages.join(", ")}
               </p>
-
-              <p className="mt-2 text-slate-700">
-                Available preview files: {project.previews.length}
+              <p>
+                Preview files listed: {project.previews.length}
               </p>
-            </article>
-
-            <div className="border-t border-slate-200 pt-8">
-              <a
-                href="/#portfolio"
-                className="inline-block rounded-full bg-blue-950 px-7 py-3 font-bold text-white transition hover:bg-blue-800"
-              >
-                Return to All Projects
-              </a>
-            </div>
-
+            </aside>
           </div>
-        </section>
+
+          <div className="browse">
+            <a href="/#portfolio">← Back to all projects</a>
+            <span>Project {project.n} / 20</span>
+          </div>
+        </div>
       </main>
 
       <Footer />
     </>
   );
-      }
+}
