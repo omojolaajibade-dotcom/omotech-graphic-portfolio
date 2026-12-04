@@ -1,53 +1,33 @@
+
 export default function Footer() {
   return (
-    <footer className="bg-blue-950 px-5 py-12 text-white">
-      <div className="container grid gap-10 md:grid-cols-3">
+    <footer id="contact">
+      <div className="wrap foot">
         <div>
-          <h2 className="text-2xl font-extrabold">
-            OMO<span className="text-amber-400">TECH</span>
-          </h2>
-          <p className="mt-4 text-sm leading-7 text-slate-300">
-            Creative design, professional branding and digital
-            solutions that help businesses communicate,
-            connect and grow.
+          <p className="eyebrow">Omotech Creative Portfolio</p>
+          <h2>Omojola Ajibade</h2>
+          <p>
+            Creative design, professional branding and visual
+            communication for businesses and organisations.
           </p>
         </div>
 
-        <div>
-          <h3 className="mb-4 font-bold text-amber-400">
-            Quick Links
-          </h3>
-          <ul className="space-y-3 text-sm text-slate-300">
-            <li><a href="/">Home</a></li>
-            <li><a href="/#about">About</a></li>
-            <li><a href="/#portfolio">Portfolio</a></li>
-            <li><a href="/#services">Services</a></li>
-            <li><a href="/#contact">Contact</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 className="mb-4 font-bold text-amber-400">
-            Contact
-          </h3>
-          <p className="text-sm text-slate-300">
-            Omojola Ajibade
-          </p>
-          <p className="mt-2 text-sm text-slate-300">
-            Email: omojola.ajibade@gmail.com
-          </p>
-          <p className="mt-2 text-sm text-slate-300">
-            Phone: 08162879275
-          </p>
-          <p className="mt-2 text-sm text-slate-300">
-            Location: Nigeria
-          </p>
+        <div className="foot-links">
+          <p className="eyebrow">Contact & Enquiries</p>
+          <a href="mailto:omojola.ajibade@gmail.com">
+            omojola.ajibade@gmail.com
+          </a>
+          <a href="tel:+2348162879275">
+            +234 816 287 9275
+          </a>
+          <p>Nigeria</p>
         </div>
       </div>
 
-      <div className="container mt-10 border-t border-slate-700 pt-6 text-center text-xs text-slate-400">
-        © {new Date().getFullYear()} Omotech.
-        All rights reserved.
+      <div className="wrap">
+        <p>
+          © {new Date().getFullYear()} Omotech. All rights reserved.
+        </p>
       </div>
     </footer>
   );
