@@ -68,76 +68,15 @@ export default async function ProjectPage({
             {category}
           </p>
 
-          <section className="case-hero">
-            <div className="case-intro">
-              <p className="eyebrow">
-                Project Portfolio · Project {projectNumber} of 20
-              </p>
+          <section className="gallery-heading">
+            <p className="eyebrow">
+              PROJECT {projectNumber} OF 20 · {category.toUpperCase()}
+            </p>
 
-              <p className="case-category">{category}</p>
-
-              <h1>{project.title}</h1>
-
-              <p className="case-description">
-                {project.problem}
-              </p>
-
-              <a href="#project-details" className="btn main">
-                Explore Case Study
-              </a>
-            </div>
-
-            <div className="case-cover">
-              <span>OMOTECH / CREATIVE PORTFOLIO</span>
-
-              <div className="case-cover-mark" aria-hidden="true">
-                {project.title.charAt(0)}
-              </div>
-
-              <div className="case-cover-bottom">
-                <span>PROJECT {projectNumber}</span>
-                <span>PROJECT PORTFOLIO</span>
-              </div>
-            </div>
-          </section>
-
-          <section
-            id="project-details"
-            className="case-grid"
-          >
-            <article className="panel">
-              <p className="eyebrow">01 / The Brief</p>
-              <h2>Project Overview</h2>
-
-              <h3>Business Problem</h3>
-              <p>{project.problem}</p>
-
-              <h3>Project Objective</h3>
-              <p>{project.objective}</p>
-
-              <h3>Target Audience</h3>
-              <p>{project.audience}</p>
-            </article>
-
-            <aside className="panel">
-              <p className="eyebrow">02 / The Execution</p>
-              <h2>Design Approach</h2>
-
-              <p>{project.decision}</p>
-
-              <h3>Project Deliverables</h3>
-              <ul>
-                {project.outputs.map((output, index) => (
-                  <li key={index}>{output}</li>
-                ))}
-              </ul>
-            </aside>
+            <h1>{project.title}</h1>
           </section>
 
           <section className="project-gallery">
-            <p className="eyebrow">03 / Selected Visuals</p>
-            <h2>Project Gallery</h2>
-
             <div className="gallery-grid">
               {project.previews.map((preview, index) => (
                 <a
@@ -149,12 +88,9 @@ export default async function ProjectPage({
                 >
                   <img
                     src={`/projects/${preview}`}
-                    alt={`${project.title} — design preview ${index + 1}`}
-                    loading="lazy"
+                    alt={`${project.title} — design ${index + 1}`}
+                    loading={index === 0 ? "eager" : "lazy"}
                   />
-                  <span>
-                    VIEW DESIGN {String(index + 1).padStart(2, "0")}
-                  </span>
                 </a>
               ))}
             </div>
@@ -162,12 +98,12 @@ export default async function ProjectPage({
 
           <section className="case-facts">
             <div>
-              <span>PROJECT NUMBER</span>
+              <span>PROJECT</span>
               <strong>{projectNumber} / 20</strong>
             </div>
 
             <div>
-              <span>DESIGN CATEGORY</span>
+              <span>CATEGORY</span>
               <strong>{category}</strong>
             </div>
 
