@@ -134,6 +134,32 @@ export default async function ProjectPage({
             </aside>
           </section>
 
+          <section className="project-gallery">
+            <p className="eyebrow">03 / Selected Visuals</p>
+            <h2>Project Gallery</h2>
+
+            <div className="gallery-grid">
+              {project.previews.map((preview, index) => (
+                <a
+                  key={`${preview}-${index}`}
+                  href={`/projects/${preview}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="gallery-item"
+                >
+                  <img
+                    src={`/projects/${preview}`}
+                    alt={`${project.title} — design preview ${index + 1}`}
+                    loading="lazy"
+                  />
+                  <span>
+                    VIEW DESIGN {String(index + 1).padStart(2, "0")}
+                  </span>
+                </a>
+              ))}
+            </div>
+          </section>
+
           <section className="case-facts">
             <div>
               <span>PROJECT NUMBER</span>
