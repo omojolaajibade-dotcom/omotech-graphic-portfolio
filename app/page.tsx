@@ -5,7 +5,7 @@ import { useState } from "react";
 import projectData from "../data/projects.json";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import ProjectCard from "../components/ProjectCard";
+import ProjectCard from "./components/ProjectCard";
 import CategoryFilter from "../components/CategoryFilter";
 
 type Project = {
