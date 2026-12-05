@@ -71,7 +71,7 @@ export default async function ProjectPage({
           <section className="case-hero">
             <div className="case-intro">
               <p className="eyebrow">
-                Independent Concept · Project {projectNumber} of 20
+                Project Portfolio · Project {projectNumber} of 20
               </p>
 
               <p className="case-category">{category}</p>
@@ -96,7 +96,7 @@ export default async function ProjectPage({
 
               <div className="case-cover-bottom">
                 <span>PROJECT {projectNumber}</span>
-                <span>INDEPENDENT CONCEPT</span>
+                <span>PROJECT PORTFOLIO</span>
               </div>
             </div>
           </section>
