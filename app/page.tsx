@@ -126,10 +126,10 @@ export default function HomePage() {
             <p className="eyebrow">About</p>
             <h2>About the Portfolio</h2>
             <p>
-              This portfolio presents practical design project
-              evidence across seven creative disciplines. Each
-              project provides further information about its
-              objectives, audience, design decisions and outputs.
+              This portfolio brings together selected design work
+              across seven creative disciplines. Each project
+              showcases its objectives, target audience, creative
+              direction, design decisions and final outputs.
             </p>
           </div>
         </section>
