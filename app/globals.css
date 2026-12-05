@@ -901,6 +901,75 @@ footer {
 }
 
 
+/* OMOTECH — PREMIUM LARGE PROJECT GALLERY */
+
+.gallery-heading {
+  margin: 1.5rem 0 2rem;
+}
+
+.gallery-heading h1 {
+  max-width: 24ch;
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  line-height: 1.12;
+}
+
+.project-gallery {
+  width: 100%;
+  margin: 1.5rem 0 3rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  width: 100%;
+}
+
+.gallery-item {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.015);
+}
+
+@media (max-width: 650px) {
+  .gallery-heading {
+    margin: 1rem 0 1.3rem;
+  }
+
+  .project-gallery {
+    margin: 1rem 0 2rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+
 
 
 
