@@ -16,7 +16,12 @@ export default function Header() {
           <a href="/#contact">Contact</a>
         </nav>
 
-        <a href="mailto:omojola.ajibade@gmail.com" className="btn main">
+        <a
+          href="https://wa.me/2348162879275"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn main"
+        >
           Hire Me
         </a>
       </div>
