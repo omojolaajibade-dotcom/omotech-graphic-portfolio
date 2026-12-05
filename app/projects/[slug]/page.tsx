@@ -53,6 +53,7 @@ export default async function ProjectPage({
   }
 
   const category = categoryNames[project.cat];
+  const projectNumber = String(project.n).padStart(2, "0");
 
   return (
     <>
@@ -60,59 +61,115 @@ export default async function ProjectPage({
 
       <main className="case">
         <div className="wrap">
+
           <p className="crumb">
-            <a href="/#portfolio">Portfolio</a> / {category}
+            <a href="/#portfolio">Portfolio</a>
+            <span> / </span>
+            {category}
           </p>
 
-          <div className="case-head">
-            <p className="eyebrow">
-              Project {project.n} of 20 · {category}
-            </p>
+          <section className="case-hero">
+            <div className="case-intro">
+              <p className="eyebrow">
+                Independent Concept · Project {projectNumber} of 20
+              </p>
 
-            <h1>{project.title}</h1>
+              <p className="case-category">{category}</p>
 
-            <p>{project.problem}</p>
-          </div>
+              <h1>{project.title}</h1>
 
-          <div className="case-grid">
-            <section className="panel">
+              <p className="case-description">
+                {project.problem}
+              </p>
+
+              <a href="#project-details" className="btn main">
+                Explore Case Study
+              </a>
+            </div>
+
+            <div className="case-cover">
+              <span>OMOTECH / CREATIVE PORTFOLIO</span>
+
+              <div className="case-cover-mark" aria-hidden="true">
+                {project.title.charAt(0)}
+              </div>
+
+              <div className="case-cover-bottom">
+                <span>PROJECT {projectNumber}</span>
+                <span>INDEPENDENT CONCEPT</span>
+              </div>
+            </div>
+          </section>
+
+          <section
+            id="project-details"
+            className="case-grid"
+          >
+            <article className="panel">
+              <p className="eyebrow">01 / The Brief</p>
               <h2>Project Overview</h2>
+
+              <h3>Business Problem</h3>
+              <p>{project.problem}</p>
 
               <h3>Project Objective</h3>
               <p>{project.objective}</p>
 
               <h3>Target Audience</h3>
               <p>{project.audience}</p>
-
-              <h3>Design Decision</h3>
-              <p>{project.decision}</p>
-            </section>
+            </article>
 
             <aside className="panel">
-              <h2>Project Outputs</h2>
+              <p className="eyebrow">02 / The Execution</p>
+              <h2>Design Approach</h2>
+
+              <p>{project.decision}</p>
+
+              <h3>Project Deliverables</h3>
               <ul>
                 {project.outputs.map((output, index) => (
                   <li key={index}>{output}</li>
                 ))}
               </ul>
-
-              <h3>Project Information</h3>
-              <p>
-                Original document pages: {project.original_pages}
-              </p>
-              <p>
-                Selected pages: {project.pages.join(", ")}
-              </p>
-              <p>
-                Preview files listed: {project.previews.length}
-              </p>
             </aside>
-          </div>
+          </section>
+
+          <section className="case-facts">
+            <div>
+              <span>PROJECT NUMBER</span>
+              <strong>{projectNumber} / 20</strong>
+            </div>
+
+            <div>
+              <span>DESIGN CATEGORY</span>
+              <strong>{category}</strong>
+            </div>
+
+            <div>
+              <span>ORIGINAL DOCUMENT</span>
+              <strong>{project.original_pages} pages</strong>
+            </div>
+
+            <div>
+              <span>SELECTED PAGES</span>
+              <strong>
+                {project.pages.length > 0
+                  ? project.pages.join(", ")
+                  : "Not specified"}
+              </strong>
+            </div>
+          </section>
 
           <div className="browse">
-            <a href="/#portfolio">← Back to all projects</a>
-            <span>Project {project.n} / 20</span>
+            <a href="/#portfolio">
+              ← Back to all projects
+            </a>
+
+            <span>
+              Project {projectNumber} / 20
+            </span>
           </div>
+
         </div>
       </main>
 
