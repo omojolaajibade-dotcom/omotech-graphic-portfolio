@@ -43,7 +43,7 @@ export default function ProjectCard({
           </div>
 
           <div className="artwork-bottom">
-            <span>INDEPENDENT CONCEPT</span>
+            <span>INDEPENDENT PROJECT</span>
             <span>{category}</span>
           </div>
         </div>
