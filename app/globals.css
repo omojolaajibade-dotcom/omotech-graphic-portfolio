@@ -615,3 +615,160 @@ footer {
     font-size: 0.48rem;
   }
 }
+
+
+.case-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+  padding: 2rem 0 3.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.case-intro {
+  padding: 1rem 0;
+}
+
+.case-category {
+  color: var(--gold);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 1rem 0;
+}
+
+.case-description {
+  max-width: 65ch;
+  color: var(--muted);
+  font-size: 1.08rem;
+  margin: 1.3rem 0 1.7rem;
+}
+
+.case-cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 340px;
+  padding: 1.5rem;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 70% 40%,
+      rgba(186, 151, 88, 0.25),
+      transparent 38%
+    ),
+    var(--dark);
+  color: white;
+  border: 1px solid #344a63;
+}
+
+.case-cover::before,
+.case-cover::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(228, 204, 160, 0.3);
+  border-radius: 50%;
+}
+
+.case-cover::before {
+  width: 270px;
+  height: 270px;
+  right: -90px;
+  top: 25px;
+}
+
+.case-cover::after {
+  width: 190px;
+  height: 190px;
+  right: -50px;
+  top: 65px;
+}
+
+.case-cover > span,
+.case-cover-bottom {
+  position: relative;
+  z-index: 1;
+  color: #e4cca0;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+
+.case-cover-mark {
+  position: relative;
+  z-index: 1;
+  color: #e4cca0;
+  font: 8rem/1 Georgia, serif;
+}
+
+.case-cover-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.case-grid {
+  margin-top: 2.5rem;
+}
+
+.case-grid .panel {
+  min-height: 100%;
+}
+
+.case-grid .panel > .eyebrow {
+  margin-bottom: 1rem;
+}
+
+.case-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.case-facts > div {
+  display: grid;
+  gap: 0.45rem;
+  align-content: start;
+}
+
+.case-facts span {
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.case-facts strong {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+@media (max-width: 650px) {
+  .case-hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-top: 1rem;
+  }
+
+  .case-cover {
+    min-height: 240px;
+  }
+
+  .case-cover-mark {
+    font-size: 6rem;
+  }
+
+  .case-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.3rem;
+  }
+  }
+
