@@ -1,29 +1,16 @@
-
 export default function Header() {
   return (
-    <header>
+    <header className="premium-header">
       <div className="wrap nav">
-        <a href="/" className="name">
-          OMOTECH
-          <span className="nav-meta">
-            Creative Design Portfolio
-          </span>
+        <a href="/" className="name" aria-label="Omotech home">
+          <span className="brand-symbol">O<span>.</span></span>
+          <span className="brand-word">OMOTECH<span className="nav-meta">CREATIVE STUDIO</span></span>
         </a>
-
         <nav aria-label="Main navigation">
-          <a href="/#portfolio">Portfolio</a>
-          <a href="/#about">About</a>
+          <a href="/#portfolio">Work</a>
           <a href="/#contact">Contact</a>
         </nav>
-
-        <a
-          href="https://wa.me/2348162879275"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn main"
-        >
-          Hire Me
-        </a>
+        <a href="https://wa.me/2348162879275" target="_blank" rel="noopener noreferrer" className="btn header-cta">Let’s talk ↗</a>
       </div>
     </header>
   );
