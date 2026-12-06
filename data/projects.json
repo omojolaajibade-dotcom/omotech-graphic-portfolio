@@ -4,7 +4,10 @@
     "slug": "aurevia-identity",
     "title": "Aurevia Group — Corporate Identity",
     "cat": 0,
-    "pages": [1, 5],
+    "pages": [
+      1,
+      5
+    ],
     "problem": "A premium advisory group needs a recognisable identity that works on formal documents and small digital surfaces.",
     "objective": "Build a coherent identity that gives prospective clients a consistent first impression.",
     "audience": "Executives, strategic partners and corporate communications teams",
@@ -16,14 +19,19 @@
       "branded stationery mockups"
     ],
     "original_pages": 6,
-    "previews": ["preview-1.webp"]
+    "previews": [
+      "preview-1.webp"
+    ]
   },
   {
     "n": 2,
     "slug": "nexora-identity",
     "title": "Nexora Digital — Technology Identity",
     "cat": 0,
-    "pages": [1, 5],
+    "pages": [
+      1,
+      5
+    ],
     "problem": "A technology company needs to communicate technical credibility across proposals, its website and social channels.",
     "objective": "Give the company a mark that stays recognisable from small icons to presentation covers.",
     "audience": "Technology buyers, operations leads and digital partners",
@@ -35,14 +43,20 @@
       "presentation and social applications"
     ],
     "original_pages": 6,
-    "previews": ["file_00000000a91482438a5303d13e196558.png"]
+    "previews": [
+      "file_00000000a91482438a5303d13e196558.png"
+    ]
   },
   {
     "n": 3,
     "slug": "primehold-profile",
     "title": "Primehold Global — Corporate Profile",
     "cat": 1,
-    "pages": [0, 4, 8],
+    "pages": [
+      0,
+      4,
+      8
+    ],
     "problem": "Prospective partners need a concise way to understand a cross-border advisory business before an introductory meeting.",
     "objective": "Make services, leadership and examples of delivery easy to find in a 12-page publication.",
     "audience": "Procurement teams, prospective partners and executive sponsors",
@@ -54,14 +68,20 @@
       "illustrative engagement highlights"
     ],
     "original_pages": 12,
-    "previews": ["preview-2.webp"]
+    "previews": [
+      "preview-2.webp"
+    ]
   },
   {
     "n": 4,
     "slug": "meridian-brochure",
     "title": "Meridian Advisory — Services Brochure",
     "cat": 1,
-    "pages": [0, 2, 6],
+    "pages": [
+      0,
+      2,
+      6
+    ],
     "problem": "Prospects may understand their operating problem but find it hard to choose an advisory engagement.",
     "objective": "Help a decision-maker identify a service and book a focused introductory conversation.",
     "audience": "Business owners, commercial directors and operations executives",
@@ -73,14 +93,19 @@
       "illustrative testimonials and contact page"
     ],
     "original_pages": 8,
-    "previews": ["file_00000000cfa88210b2b077e16567e9cb.png"]
+    "previews": [
+      "file_00000000cfa88210b2b077e16567e9cb.png"
+    ]
   },
   {
     "n": 5,
     "slug": "aurevia-flyer",
     "title": "Aurevia Group — Private Advisory Promotion",
     "cat": 2,
-    "pages": [0, 1],
+    "pages": [
+      0,
+      1
+    ],
     "problem": "A single promotional message needs to work in both a portrait placement and a square social feed.",
     "objective": "Encourage consultation enquiries with one concise proposition and one action.",
     "audience": "Founders, leadership teams and prospective advisory clients",
@@ -91,14 +116,20 @@
       "consultation call to action"
     ],
     "original_pages": 2,
-    "previews": ["1796227689336.jpg"]
+    "previews": [
+      "1796227689336.jpg"
+    ]
   },
   {
     "n": 6,
     "slug": "eloria-social",
     "title": "Eloria Skin — Cloudveil Social Launch",
     "cat": 2,
-    "pages": [0, 1, 4],
+    "pages": [
+      0,
+      1,
+      4
+    ],
     "problem": "A skincare launch needs recognisable branding across posts with different messages and viewing times.",
     "objective": "Introduce the range, encourage discovery and communicate a sample offer without crowding small screens.",
     "audience": "Skincare shoppers discovering the brand on Instagram and Facebook",
@@ -122,7 +153,11 @@
     "slug": "eloria-packaging",
     "title": "Eloria Skin — Cloudveil Packaging",
     "cat": 3,
-    "pages": [1, 3, 4],
+    "pages": [
+      1,
+      3,
+      4
+    ],
     "problem": "Two related skincare products need clear identification on small labels and a coordinated shelf presentation.",
     "objective": "Make the product name and volume easy to distinguish while giving the collection a recognisable visual system.",
     "audience": "Skincare shoppers, stockists and packaging production teams",
@@ -143,7 +178,11 @@
     "slug": "aurevia-stationery",
     "title": "Aurevia Group — Business Stationery",
     "cat": 0,
-    "pages": [0, 4, 9],
+    "pages": [
+      0,
+      4,
+      9
+    ],
     "problem": "A growing advisory team needs consistent everyday documents across correspondence, billing and meetings.",
     "objective": "Standardise the mark, contact information and spacing across physical and digital templates.",
     "audience": "Administrative staff, account teams and external recipients",
@@ -159,14 +198,20 @@
       "document cover and mockup"
     ],
     "original_pages": 10,
-    "previews": ["preview-1.webp"]
+    "previews": [
+      "preview-1.webp"
+    ]
   },
   {
     "n": 9,
     "slug": "nexora-investor",
     "title": "Nexora Digital — Investor Narrative",
     "cat": 1,
-    "pages": [0, 4, 10],
+    "pages": [
+      0,
+      4,
+      10
+    ],
     "problem": "A fictional technology company needs to explain its customer problem, offer and commercial model in a short meeting.",
     "objective": "Guide investors from the operating problem to a plausible rollout and clearly labelled sample financials.",
     "audience": "Early-stage investors, strategic partners and accelerator reviewers",
@@ -188,7 +233,10 @@
     "slug": "nexora-web",
     "title": "Nexora Digital — Responsive Lead Generation",
     "cat": 4,
-    "pages": [0, 1],
+    "pages": [
+      0,
+      1
+    ],
     "problem": "A digital services website needs to turn a broad offer into a clear route to enquiry on desktop and mobile.",
     "objective": "Help visitors discover the right service package and start a project conversation.",
     "audience": "Operations managers, founders and procurement staff",
@@ -206,28 +254,30 @@
   },
   {
     "n": 11,
-    "slug": "nexora-motion",
-    "title": "Nexora Digital — Eight-Second Logo Reveal",
-    "cat": 6,
-    "pages": [0],
-    "problem": "A technology brand needs a short introduction that remains legible with the sound off.",
-    "objective": "Create an ident reusable in presentations, websites and social video.",
-    "audience": "Corporate video viewers, prospects and social audiences",
-    "decision": "Geometric lines establish movement, then the symbol resolves before the wordmark and tagline appear. The completed lockup holds long enough to read.",
+    "slug": "omotech-editorial-showcase",
+    "title": "Omotech Creative Studio — Editorial Showcase",
+    "cat": 1,
+    "pages": [],
+    "problem": "A creative studio needs a strong visual showcase that brings its design range together.",
+    "objective": "Present a polished, image-led selection of creative work.",
+    "audience": "Businesses and clients looking for professional creative design.",
+    "decision": "A bold visual-led presentation replaces the previous logo-reveal concept.",
     "outputs": [
-      "8-second 16:9 MP4",
-      "motion storyboard",
-      "editable animation generator"
+      "Creative portfolio visual"
     ],
     "original_pages": 1,
-    "previews": ["file_00000000a91482438a5303d13e196558.png"]
+    "previews": [
+      "file_000000000e7c8210a83e64da4ca68ce8.png"
+    ]
   },
   {
     "n": 12,
     "slug": "primehaven-video",
     "title": "Primehaven Properties — Alder House Reel",
     "cat": 6,
-    "pages": [0],
+    "pages": [
+      0
+    ],
     "problem": "A property advertiser needs to communicate location, amenities and the viewing action within a short vertical ad.",
     "objective": "Build interest and prompt private-viewing enquiries through a 20-second reel.",
     "audience": "Mobile-first luxury property buyers and relocation prospects",
@@ -250,7 +300,12 @@
     "slug": "working-edit",
     "title": "The Working Edit — Lifestyle Magazine",
     "cat": 1,
-    "pages": [0, 3, 5, 6],
+    "pages": [
+      0,
+      3,
+      5,
+      6
+    ],
     "problem": "A new magazine needs a repeatable structure that distinguishes articles, interviews and photographic pages.",
     "objective": "Make an eight-page issue easy to scan while giving each story its own visual character.",
     "audience": "Readers interested in business, work and modern living",
@@ -264,14 +319,18 @@
       "infographic and back cover"
     ],
     "original_pages": 8,
-    "previews": ["preview-3.webp"]
+    "previews": [
+      "preview-3.webp"
+    ]
   },
   {
     "n": 14,
     "slug": "digital-transformation",
     "title": "Digital Transformation — Seven-Stage Roadmap",
     "cat": 5,
-    "pages": [0],
+    "pages": [
+      0
+    ],
     "problem": "Non-specialist stakeholders need a shared view of what a digital transformation programme involves.",
     "objective": "Make the sequence and purpose of seven stages understandable at a glance.",
     "audience": "Business owners, programme sponsors and workshop participants",
@@ -290,7 +349,11 @@
     "slug": "atlas-summit",
     "title": "Atlas Business Summit — Event Identity",
     "cat": 2,
-    "pages": [0, 4, 6],
+    "pages": [
+      0,
+      4,
+      6
+    ],
     "problem": "An international summit needs one visual system for materials read at different distances and times.",
     "objective": "Promote registration and keep important event details recognisable from invite to onsite badge.",
     "audience": "Delegates, speakers, organisers and sponsors",
@@ -306,14 +369,20 @@
       "two countdown designs"
     ],
     "original_pages": 9,
-    "previews": ["file_00000000cfa88210b2b077e16567e9cb.png"]
+    "previews": [
+      "file_00000000cfa88210b2b077e16567e9cb.png"
+    ]
   },
   {
     "n": 16,
     "slug": "maison-elan",
     "title": "Maison Élan — Restaurant Identity and Menu",
     "cat": 0,
-    "pages": [0, 1, 5],
+    "pages": [
+      0,
+      1,
+      5
+    ],
     "problem": "An upscale restaurant needs a distinct identity while keeping dishes and prices easy to read.",
     "objective": "Connect printed menus, tabletop promotions and reservation touchpoints with a consistent identity.",
     "audience": "Diners, hospitality teams and prospective guests",
@@ -328,14 +397,20 @@
       "social graphic"
     ],
     "original_pages": 8,
-    "previews": ["file_000000008ed0824384a57b930ba33ff6.png"]
+    "previews": [
+      "file_000000008ed0824384a57b930ba33ff6.png"
+    ]
   },
   {
     "n": 17,
     "slug": "primehold-report",
     "title": "Primehold Global — Annual Report",
     "cat": 5,
-    "pages": [0, 4, 5],
+    "pages": [
+      0,
+      4,
+      5
+    ],
     "problem": "Stakeholders need to distinguish financial performance, operational progress and governance in one report.",
     "objective": "Make illustrative annual results and forward priorities readable in a 10-page publication.",
     "audience": "Board members, investors and corporate stakeholders",
@@ -347,14 +422,20 @@
       "governance and sustainability pages"
     ],
     "original_pages": 10,
-    "previews": ["preview-2.webp"]
+    "previews": [
+      "preview-2.webp"
+    ]
   },
   {
     "n": 18,
     "slug": "kinetiq-commerce",
     "title": "Kinetiq A1 — Electronics Commerce Campaign",
     "cat": 2,
-    "pages": [0, 1, 3],
+    "pages": [
+      0,
+      1,
+      3
+    ],
     "problem": "Shoppers need consistent product imagery and quick access to features, price and comparison information across placements.",
     "objective": "Help readers recognise the same headphone model and understand the offer at each buying stage.",
     "audience": "Electronics shoppers comparing wireless headphones across ads and product pages",
@@ -368,14 +449,20 @@
       "social ad"
     ],
     "original_pages": 6,
-    "previews": ["file_000000004f70824386dab39b53b982fd.png"]
+    "previews": [
+      "file_000000004f70824386dab39b53b982fd.png"
+    ]
   },
   {
     "n": 19,
     "slug": "primehaven-campaign",
     "title": "Primehaven Properties — Real Estate Campaign",
     "cat": 2,
-    "pages": [0, 3, 4],
+    "pages": [
+      0,
+      3,
+      4
+    ],
     "problem": "A property business needs campaigns for sale, rental and awareness without confusing enquiries between listings.",
     "objective": "Maintain a recognisable identity while keeping property facts and next steps specific to each placement.",
     "audience": "Luxury home buyers, renters, relocating households and agents",
@@ -400,7 +487,11 @@
     "slug": "studio-portfolio",
     "title": "Omojola Kazeem Ajibade — Portfolio Publication",
     "cat": 4,
-    "pages": [0, 5, 8],
+    "pages": [
+      0,
+      5,
+      8
+    ],
     "problem": "A multi-disciplinary designer needs to show related capabilities without making visitors sift through unrelated files.",
     "objective": "Help prospective clients and recruiters find relevant work and start a direct enquiry.",
     "audience": "Business owners, corporate teams, recruiters and international freelance clients",
@@ -414,7 +505,6 @@
     "original_pages": 14,
     "previews": [
       "file_00000000035e482469cb2b0080ba4442c.png",
-      "file_000000000e7c8210a83e64da4ca68ce8.png",
       "file_00000000560881f4b43636c9d4aaaa91.png",
       "1796227689336.jpg"
     ]
