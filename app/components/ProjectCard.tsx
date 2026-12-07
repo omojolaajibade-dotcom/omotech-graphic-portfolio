@@ -5,15 +5,17 @@ type Project = {
 };
 type ProjectCardProps = { project: Project; category: string };
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export default function ProjectCard({ project, category }: ProjectCardProps) {
   const projectNumber = String(project.n).padStart(2, "0");
   const preview = project.previews[0];
   return (
     <article className="premium-card">
-      <a href={`/projects/${project.slug}/`} aria-label={`View ${project.title}`}>
+      <a href={`${basePath}/projects/${project.slug}/`} aria-label={`View ${project.title}`}>
         <div className="project-artwork">
           {preview ? (
-            <img src={`/projects/${preview}`} alt={`${project.title} — design preview`} loading="lazy" />
+            <img src={`${basePath}/projects/${preview}`} alt={`${project.title} — design preview`} loading="lazy" />
           ) : (
             <div className="artwork-placeholder">
               <span>OMOTECH</span><strong>{projectNumber}</strong><span>CREATIVE PORTFOLIO</span>
