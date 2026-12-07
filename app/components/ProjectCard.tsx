@@ -10,7 +10,7 @@ export default function ProjectCard({ project, category }: ProjectCardProps) {
   const preview = project.previews[0];
   return (
     <article className="premium-card">
-      <a href={`/projects/${project.slug}`} aria-label={`View ${project.title}`}>
+      <a href={`/projects/${project.slug}/`} aria-label={`View ${project.title}`}>
         <div className="project-artwork">
           {preview ? (
             <img src={`/projects/${preview}`} alt={`${project.title} — design preview`} loading="lazy" />
