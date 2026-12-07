@@ -54,7 +54,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <div><span>SELECTED PAGES</span><strong>{project.pages.length > 0 ? project.pages.join(", ") : "Not specified"}</strong></div>
           </section>
           <div className="browse">
-            <a href="/portfolio/#portfolio">← Back to all projects</a>
+            <a href={`${basePath}/#portfolio`}>← Back to all projects</a>
             <span>Project {projectNumber} / 20</span>
           </div>
         </div>
