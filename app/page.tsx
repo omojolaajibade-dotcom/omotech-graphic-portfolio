@@ -37,8 +37,8 @@ export default function HomePage() {
               </div>
               <span className="hero-index">INDEPENDENT CREATIVE DESIGN · NIGERIA / WORLDWIDE</span>
             </div>
-            <a className="hero-art" href="/portfolio/projects/primehaven-campaign/" aria-label="View Primehaven property campaign">
-              <img src="/portfolio/projects/file_00000000c72882439373e96ab4a1f416.png" alt="Primehaven property campaign design" fetchPriority="high" />
+            <a className="hero-art" href="/projects/primehaven-campaign/" aria-label="View Primehaven property campaign">
+              <img src="/projects/file_00000000c72882439373e96ab4a1f416.png" alt="Primehaven property campaign design" fetchPriority="high" />
               <span>SELECTED CREATIVE WORK <b>↗</b></span>
             </a>
           </div>
