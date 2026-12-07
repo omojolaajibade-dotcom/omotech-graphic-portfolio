@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -9,132 +8,75 @@ import ProjectCard from "./components/ProjectCard";
 import CategoryFilter from "../components/CategoryFilter";
 
 type Project = {
-  n: number;
-  slug: string;
-  title: string;
-  cat: number;
-  pages: number[];
-  problem: string;
-  objective: string;
-  audience: string;
-  decision: string;
-  outputs: string[];
-  original_pages: number;
-  previews: string[];
+  n: number; slug: string; title: string; cat: number; pages: number[];
+  problem: string; objective: string; audience: string; decision: string;
+  outputs: string[]; original_pages: number; previews: string[];
 };
 
 const projects = projectData as Project[];
-
 const categoryNames = [
-  "Brand & Identity",
-  "Business & Editorial",
-  "Marketing & Advertising",
-  "Packaging & Product Design",
-  "Digital & UI Design",
-  "Information & Data Design",
-  "Motion & Video",
+  "Brand & Identity", "Business & Editorial", "Marketing & Advertising",
+  "Packaging & Product Design", "Digital & UI Design",
+  "Information & Data Design", "Motion & Video",
 ];
-
-const categories = ["All Projects", ...categoryNames];
+const categories = ["All Work", ...categoryNames];
 
 export default function HomePage() {
-  const [activeCategory, setActiveCategory] =
-    useState("All Projects");
-
-  const filteredProjects =
-    activeCategory === "All Projects"
-      ? projects
-      : projects.filter(
-          (project) =>
-            categoryNames[project.cat] === activeCategory
-        );
+  const [activeCategory, setActiveCategory] = useState("All Work");
+  const filteredProjects = activeCategory === "All Work"
+    ? projects
+    : projects.filter((project) => categoryNames[project.cat] === activeCategory);
 
   return (
     <>
       <Header />
-
       <main>
-        <section className="hero">
-          <div className="wrap hero-grid">
-            <div>
-              <p className="eyebrow">Omotech Creative Portfolio</p>
-
-              <h1>
-                Creative Design.
-                <br />
-                Strategic Visual Communication.
-              </h1>
-
-              <p>
-                Explore a collection of practical design projects
-                across brand identity, business publications,
-                marketing, packaging, digital experiences,
-                information design and motion graphics.
-              </p>
-
-              <a href="#portfolio" className="btn main">
-                Explore Portfolio
-              </a>
+        <section className="premium-hero">
+          <div className="wrap premium-hero-grid">
+            <div className="premium-hero-copy">
+              <p className="eyebrow">OMOTECH · CREATIVE PORTFOLIO</p>
+              <h1>Visuals that make brands <em>memorable.</em></h1>
+              <p className="hero-specialties">Branding · Campaigns · Editorial · Digital · Motion</p>
+              <div className="hero-actions">
+                <a href="#portfolio" className="btn">Explore selected work</a>
+                <a href="#contact" className="text-link">Start a project ↗</a>
+              </div>
+              <span className="hero-index">INDEPENDENT CREATIVE DESIGN · NIGERIA / WORLDWIDE</span>
             </div>
-
-            <div>
-              <h2>Design with purpose.</h2>
-              <p>
-                Building clear, consistent and meaningful visual
-                experiences for businesses and organisations.
-              </p>
-            </div>
+            <a className="hero-art" href="/projects/primehaven-campaign" aria-label="View Primehaven property campaign">
+              <img src="/projects/file_00000000c72882439373e96ab4a1f416.png" alt="Primehaven property campaign design" fetchPriority="high" />
+              <span>SELECTED CREATIVE WORK <b>↗</b></span>
+            </a>
           </div>
         </section>
 
-        <section id="portfolio" className="gallery">
+        <section id="portfolio" className="premium-gallery">
           <div className="wrap">
-            <div className="gallery-head">
+            <div className="premium-section-head">
               <div>
-                <p className="eyebrow">Selected Projects</p>
-                <h2>Explore the Portfolio</h2>
-                <p>
-                  Browse all 20 projects or filter by design category.
-                </p>
+                <p className="eyebrow">THE COLLECTION · 01—20</p>
+                <h2>Selected work<span>.</span></h2>
               </div>
+              <p className="section-note">A considered mix of identities, campaigns and visual experiences.</p>
             </div>
-
-            <CategoryFilter
-              categories={categories}
-              activeCategory={activeCategory}
-              onCategoryChange={setActiveCategory}
-            />
-
-            <p className="result">
-              Showing {filteredProjects.length} of {projects.length} projects
-            </p>
-
-            <div className="grid">
+            <CategoryFilter categories={categories} activeCategory={activeCategory} onCategoryChange={setActiveCategory} />
+            <p className="result" aria-live="polite">{filteredProjects.length} projects</p>
+            <div className="premium-project-grid">
               {filteredProjects.map((project) => (
-                <ProjectCard
-                  key={project.slug}
-                  project={project}
-                  category={categoryNames[project.cat]}
-                />
+                <ProjectCard key={project.slug} project={project} category={categoryNames[project.cat]} />
               ))}
             </div>
           </div>
         </section>
 
-        <section id="about" className="gallery">
-          <div className="wrap">
-            <p className="eyebrow">About</p>
-            <h2>About the Portfolio</h2>
-            <p>
-              This portfolio brings together selected design work
-              across seven creative disciplines. Each project
-              showcases its objectives, target audience, creative
-              direction, design decisions and final outputs.
-            </p>
+        <section className="premium-contact-band">
+          <div className="wrap premium-contact-inner">
+            <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
+            <h2>Let’s create something<br /><em>worth remembering.</em></h2>
+            <a className="btn gold-button" href="#contact">Get in touch ↗</a>
           </div>
         </section>
       </main>
-
       <Footer />
     </>
   );
