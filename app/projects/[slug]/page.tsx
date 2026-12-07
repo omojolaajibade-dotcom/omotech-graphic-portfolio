@@ -9,6 +9,7 @@ type Project = {
   outputs: string[]; original_pages: number; previews: string[];
 };
 const projects = projectData as Project[];
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const categoryNames = [
   "Brand & Identity", "Business & Editorial", "Marketing & Advertising",
   "Packaging & Product Design", "Digital & UI Design",
@@ -29,7 +30,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <main className="case">
         <div className="wrap">
           <p className="crumb">
-            <a href="/portfolio/#portfolio">Portfolio</a><span> / </span>{category}
+            <a href={`${basePath}/#portfolio`}>Portfolio</a><span> / </span>{category}
           </p>
           <section className="gallery-heading">
             <p className="eyebrow">PROJECT {projectNumber} OF 20 · {category.toUpperCase()}</p>
@@ -38,9 +39,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <section className="project-gallery">
             <div className="gallery-grid">
               {project.previews.map((preview, index) => (
-                <a key={`${preview}-${index}`} href={`/portfolio/projects/${preview}`}
+                <a key={`${preview}-${index}`} href={`${basePath}/projects/${preview}`}
                   target="_blank" rel="noopener noreferrer" className="gallery-item">
-                  <img src={`/portfolio/projects/${preview}`} alt={`${project.title} — design ${index + 1}`}
+                  <img src={`${basePath}/projects/${preview}`} alt={`${project.title} — design ${index + 1}`}
                     loading={index === 0 ? "eager" : "lazy"} />
                 </a>
               ))}
