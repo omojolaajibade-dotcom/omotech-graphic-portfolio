@@ -5,7 +5,7 @@ type Project = {
 };
 type ProjectCardProps = { project: Project; category: string };
 
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const basePath = "/portfolio";
 
 export default function ProjectCard({ project, category }: ProjectCardProps) {
   const projectNumber = String(project.n).padStart(2, "0");

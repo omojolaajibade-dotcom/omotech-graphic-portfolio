@@ -9,7 +9,7 @@ type Project = {
   outputs: string[]; original_pages: number; previews: string[];
 };
 const projects = projectData as Project[];
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const basePath = "/portfolio";
 const categoryNames = [
   "Brand & Identity", "Business & Editorial", "Marketing & Advertising",
   "Packaging & Product Design", "Digital & UI Design",
