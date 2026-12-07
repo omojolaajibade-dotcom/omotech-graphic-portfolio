@@ -11,6 +11,7 @@ type Project = {
   outputs: string[]; original_pages: number; previews: string[];
 };
 const projects = projectData as Project[];
+const basePath = "/portfolio";
 const categoryNames = [
   "Brand & Identity", "Business & Editorial", "Marketing & Advertising",
   "Packaging & Product Design", "Digital & UI Design",
@@ -37,8 +38,8 @@ export default function HomePage() {
               </div>
               <span className="hero-index">INDEPENDENT CREATIVE DESIGN · NIGERIA / WORLDWIDE</span>
             </div>
-            <a className="hero-art" href="/projects/primehaven-campaign/" aria-label="View Primehaven property campaign">
-              <img src="/projects/file_00000000c72882439373e96ab4a1f416.png" alt="Primehaven property campaign design" fetchPriority="high" />
+            <a className="hero-art" href={`${basePath}/projects/primehaven-campaign/`} aria-label="View Primehaven property campaign">
+              <img src={`${basePath}/projects/file_00000000c72882439373e96ab4a1f416.png`} alt="Primehaven property campaign design" fetchPriority="high" />
               <span>SELECTED CREATIVE WORK <b>↗</b></span>
             </a>
           </div>
