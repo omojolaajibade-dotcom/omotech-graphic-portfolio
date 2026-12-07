@@ -1,4 +1,4 @@
-const PORTFOLIO_ORIGIN = "https://omotech-graphic-portfolio.pages.dev";
+const PORTFOLIO_ORIGIN = "https://portfolio-subpath-preview.omotech-graphic-portfolio.pages.dev";
 
 export default {
   async fetch(request) {
