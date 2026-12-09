@@ -2,6 +2,7 @@
 import { useState } from "react";
 import projectData from "../data/projects.json";
 import Header from "../components/Header";
+import FeaturedVtu from "./omotech-vtu/FeaturedVtu";
 import Footer from "../components/Footer";
 import ProjectCard from "./components/ProjectCard";
 import CategoryFilter from "../components/CategoryFilter";
@@ -44,6 +45,7 @@ export default function HomePage() {
             </a>
           </div>
         </section>
+        <FeaturedVtu />
         <section id="portfolio" className="premium-gallery">
           <div className="wrap">
             <div className="premium-section-head">
