@@ -1,0 +1,24 @@
+.feature, .case { background: #f4faff; color: #122644; }
+.feature { padding: clamp(2.5rem, 6vw, 5rem) 0; }
+.featureGrid { display: grid; grid-template-columns: .95fr 1.05fr; align-items: center; gap: clamp(1.4rem, 4vw, 4rem); }
+.kicker { margin: 0 0 .65rem; color: #1250a5; font-size: .83rem; font-weight: 700; }
+.feature h2, .case h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1.04; margin: 0 0 1rem; color: #122644; }
+.summary { max-width: 60ch; color: #324968; margin: 0 0 1.35rem; line-height: 1.6; }
+.hero { display: block; width: 100%; height: auto; border-radius: 1rem; border: 1px solid #c5dbee; }
+.actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.primary, .secondary { display: inline-flex; min-height: 44px; align-items: center; padding: .55rem .95rem; border-radius: .5rem; font-weight: 700; text-decoration: none; }
+.primary { background: #104eac; color: #fff; }
+.primary:hover { background: #083777; }
+.secondary { border: 1px solid #6c95c8; color: #163c70; }
+.back { display: inline-block; color: #104eac; margin: 0 0 1.8rem; }
+.case { padding: 2rem 0 4rem; }
+.section { border-top: 1px solid #c5dbee; margin-top: 2rem; padding-top: 1.2rem; }
+.section h2 { color: #122644; margin: 0 0 .5rem; font-size: clamp(1.45rem, 3vw, 2.1rem); }
+.section p { color: #324968; max-width: 80ch; line-height: 1.6; }
+.panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.panels figure { margin: 0; }
+.panels img { display: block; width: 100%; height: auto; border: 1px solid #c5dbee; border-radius: .75rem; }
+.panels figcaption { margin-top: .45rem; color: #324968; font-size: .9rem; }
+@media (max-width: 740px) {
+  .featureGrid, .panels { grid-template-columns: 1fr; }
+}
